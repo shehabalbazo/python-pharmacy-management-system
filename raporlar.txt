@@ -1,0 +1,2 @@
+{'Barkod No': 12, 'Adet': 3, 'Fiyat': 165}
+{'Barkod No': 14, 'Adet': 1, 'Fiyat': 65}

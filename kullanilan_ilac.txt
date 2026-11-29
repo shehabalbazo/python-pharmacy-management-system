@@ -1,0 +1,2 @@
+{'tc': '454', 'barkod': '11', 'ilac_adi': 'Parol Plus', 'tarih': '14/05/2025', 'adet': 5}
+{'tc': '963', 'barkod': '11', 'ilac_adi': 'Parol_Plus', 'tarih': '16/05/2025', 'adet': 3}

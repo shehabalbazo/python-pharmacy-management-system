@@ -1,0 +1,4 @@
+['11', 'Parol_Plus', 'Atabay_Kimya', '50', '100']
+['13', 'Flagyl', 'Sanofi', '5', '60']
+['14', 'Butopan', 'Stot_Pharma', '25', '100']
+['12', 'Paor', 'fsd', '4', '55']
